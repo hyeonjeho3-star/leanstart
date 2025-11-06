@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where:*)",
+      "Bash(dir:*)",
+      "Bash(ollama list:*)",
+      "Bash(python:*)",
+      "Bash(mkdir:*)",
+      "Bash(venv/Scripts/python.exe -m pip:*)",
+      "Bash(venv/Scripts/python.exe:*)",
+      "Bash(py:*)",
+      "Bash(venv311/Scripts/python.exe -m pip install:*)",
+      "Bash(venv311/Scripts/python.exe:*)",
+      "Bash(venv311\\Scripts\\python.exe:*)",
+      "Bash(venv311Scriptspip list)",
+      "Bash(findstr:*)",
+      "Bash(venv311/Scripts/pip.exe:*)",
+      "Bash(venv311Scriptspython.exe test_search_interface.py)",
+      "Bash(cleanup_simulation.txt)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "embedding": {
+    "model": "ko-sroberta",
+    "model_path": "models/onnx/ko-sroberta.onnx",
+    "use_gpu": true,
+    "gpu_provider": "CUDAExecutionProvider",
+    "dimension": 768
+  },
+  "search": {
+    "type": "hybrid",
+    "vector_weight": 0.7,
+    "bm25_weight": 0.3,
+    "top_k": 3,
+    "min_score": 0.3
+  },
+  "llm": {
+    "model": "qwen2.5:7b",
+    "temperature": 0.7,
+    "max_tokens": 512,
+    "ollama_host": "http://127.0.0.1:11434"
+  },
+  "cache": {
+    "enabled": true,
+    "max_size": 100,
+    "ttl_seconds": 3600
+  },
+  "vector_db": {
+    "collection_name": "rag_documents",
+    "persist_directory": "data/vector_db",
+    "distance_metric": "l2"
+  },
+  "chunking": {
+    "chunk_size": 500,
+    "chunk_overlap": 100
+  },
+  "ui": {
+    "port": 7860,
+    "share": false,
+    "theme": "soft",
+    "server_name": "0.0.0.0"
+  },
+  "monitor": {
+    "enabled": true,
+    "port": 7861,
+    "log_max_size": 100
+  }
+}
