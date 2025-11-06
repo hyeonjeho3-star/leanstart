@@ -33,6 +33,9 @@ temp/
 tmp/
 cleanup_simulation.txt
 
+# Large model files (download via download_model.py)
+models/onnx/*.onnx
+
 # Environment variables
 .env
 .env.local

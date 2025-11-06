@@ -31,7 +31,19 @@ GPU 가속 하이브리드 검색과 LLM 기반 답변 생성을 결합한 고�
 
 ## 🚀 빠른 시작
 
-### 1초 만에 시작하기
+### 1. 모델 다운로드 (최초 1회)
+
+```bash
+# 가상환경 활성화
+venv311\Scripts\activate
+
+# ONNX 모델 다운로드 (422MB)
+python download_model.py
+```
+
+모델 다운로드는 최초 1회만 필요합니다.
+
+### 2. 1초 만에 시작하기
 
 ```bash
 start_rag.bat
@@ -104,7 +116,7 @@ C:\Users\hyeon\Desktop\projrct\251105\
 │   └── cache_manager.py              # ✨ LRU + TTL 캐싱
 │
 ├── models/onnx/                      # ONNX 모델
-│   └── ko-sroberta.onnx              # 한국어 임베딩 모델 (442MB)
+│   └── ko-sroberta.onnx              # 한국어 임베딩 모델 (422MB, download_model.py로 다운로드)
 │
 ├── data/                             # 데이터
 │   ├── raw/                          # 원본 PDF
