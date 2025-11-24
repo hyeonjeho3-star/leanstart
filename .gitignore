@@ -1,54 +1,21 @@
 # Python
 __pycache__/
 *.py[cod]
-*$py.class
-*.so
-.Python
-*.pyc
-*.pyo
-*.pyd
-
-# Virtual Environment
-venv/
 venv311/
-ENV/
-env/
+*.log
 
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
+# Node.js
+node_modules/
+frontend/build/
+
+# Data
+data/vector_db/
+vectordb/
+models/onnx/*.onnx
 
 # OS
 .DS_Store
-Thumbs.db
-*.log
+nul
 
-# Project specific
-data/vector_db/
-*.tmp
-temp/
-tmp/
-cleanup_simulation.txt
-
-# Large model files (download via download_model.py)
-models/onnx/*.onnx
-
-# Environment variables
-.env
-.env.local
-
-# Test cache
-.pytest_cache/
-htmlcov/
-.coverage
-
-# Build artifacts
-build/
-dist/
-*.egg-info/
-
-# Backup files
-*_backup_*/
+# Claude
+.claude/settings.local.json
